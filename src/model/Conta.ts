@@ -1,4 +1,4 @@
-export class Conta {
+export abstract class Conta {
 
 
     // ATRIBUTOS DA CLASSE 
@@ -162,7 +162,7 @@ public depositar(valor: number): void {
     console.log(`Número da agência: ${this._agencia}`);
     console.log(`Nome do titular: ${this._titular}`);
     console.log(`Tipo da conta: ${tipo}`);
-    console.log(`Saldo da conta: R$ ${this._saldo.toFixed(2)}`);
+    console.log(`Saldo da conta: R$: ${this._saldo.toFixed(2)}`);
     }
 
 
