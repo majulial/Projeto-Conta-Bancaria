@@ -2,7 +2,7 @@ import {Conta} from "./Conta";
 export class ContaPoupanca extends Conta {
     // ATRIBUTOS ESPECIFICOS DE CONTA CORRENTE 
 
-    private _aniversario: string;
+    private _aniversario: number;
 
 
        constructor(
@@ -11,7 +11,7 @@ export class ContaPoupanca extends Conta {
         titular: string,
         tipo: number,
         saldo: number,
-        aniversario: string
+        aniversario: number
     ) {
         super(numero, agencia, titular, tipo, saldo);
         this._aniversario = aniversario;
@@ -25,7 +25,7 @@ export class ContaPoupanca extends Conta {
     }
 
 
-    public set aniversario(aniversario: string) {
+    public set aniversario(aniversario: number) {
         this._aniversario = aniversario;
     }
 
